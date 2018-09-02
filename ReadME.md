@@ -1,7 +1,9 @@
 # Learn python and make test app and funny apps
 
 ## Team
-Changwoo, JaeGwon, Seongyul
+Changwoo 장창우 (하냐마냐)  
+JaeGwon  홍재권
+Seongyul 김성율
 
 ## Study
 ### 파이썬이란?
